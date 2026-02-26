@@ -59,4 +59,5 @@ def main():
     print(colored(f"[✓] Results saved in {RESULT_FILE}", "cyan"))
 
 if __name__ == "__main__":
+
     main()
